@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T11:30:26.986919+00:00",
-  "totalJobs": 729,
+  "lastUpdated": "2026-11-29T11:42:38.977970+00:00",
+  "totalJobs": 731,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -24,7 +24,7 @@
       "applyUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8205846",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8205846",
-      "postedAt": "2026-11-28T06:12:18-05:00",
+      "postedAt": "2026-11-29T06:12:46-05:00",
       "tags": [
         "Claude Code",
         "Python",
@@ -37,25 +37,73 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-gitlab-8963786002",
+      "id": "gr-samsara-8052685",
+      "company": "Samsara",
+      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+      "location": "Remote - Poland",
+      "locations": [
+        "Remote - Poland"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
+      "postedAt": "2026-11-28T07:15:00-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "GraphQL",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "company": "Truelogic Software",
+      "position": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+      "location": "Remote (Latin America)",
+      "locations": [
+        "Latin America"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "postedAt": "2026-11-28T01:40:41+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-data-scientist-enterprise-analytics-gitlab-1138232",
       "company": "GitLab",
       "position": "Data Scientist, Enterprise Analytics",
-      "location": "Remote, United Kingdom",
+      "location": "Remote (UK Only)",
       "locations": [
-        "Remote, United Kingdom"
+        "UK Only"
       ],
       "remote": true,
       "salary": "",
       "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-      "postedAt": "2026-11-27T18:05:12-05:00",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+      "postedAt": "2026-11-27T23:40:34+00:00",
       "tags": [
         "Claude Code",
         "Python"
       ],
-      "companyIcon": "https://gitlab.com/favicon.ico"
+      "companyIcon": ""
     },
     {
       "id": "gr-binance-5025783101",
