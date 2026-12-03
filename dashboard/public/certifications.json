@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-01T20:42:58Z",
+  "lastUpdated": "2026-12-03T01:52:48Z",
   "sources": [
     "Anthropic Academy",
     "Anthropic Partner Academy",
@@ -1647,7 +1647,7 @@
       "role": "Developer",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-03"
     },
     {
       "provider": "GitHub",
@@ -1666,7 +1666,7 @@
       "role": "Developer",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-03"
     },
     {
       "provider": "GitHub",
@@ -1685,7 +1685,7 @@
       "role": "Business",
       "platform": "Microsoft Learn",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-03"
     }
   ]
 }
