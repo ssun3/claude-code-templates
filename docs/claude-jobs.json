@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T11:36:47.960487+00:00",
-  "totalJobs": 717,
+  "lastUpdated": "2026-12-07T12:55:56.914625+00:00",
+  "totalJobs": 718,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -11,26 +11,475 @@
   ],
   "jobs": [
     {
-      "id": "rok-remote-security-lead-remote-europe-everai-1138606",
-      "company": "EverAI",
-      "position": "Security Lead (Remote - Europe)",
-      "location": "Remote (Europe)",
+      "id": "gr-opswat-4731624005",
+      "company": "OPSWAT",
+      "position": "Senior AI Engineer, Marketing",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
       "locations": [
-        "Europe"
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
       ],
-      "remote": true,
-      "salary": "$90k–$150k",
-      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
-      "postedAt": "2026-12-05T08:00:04+00:00",
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4731624005?gh_jid=4731624005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4731624005?gh_jid=4731624005",
+      "postedAt": "2026-12-07T07:51:59-05:00",
       "tags": [
         "Claude Code",
         "Python",
-        "GCP",
+        "PostgreSQL",
+        "AWS",
+        "Azure",
+        "Cursor",
+        "Copilot",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-zocdoc-8435210",
+      "company": "Zocdoc",
+      "position": "SDET",
+      "location": "Pune, Maharashtra, India",
+      "locations": [
+        "Pune, Maharashtra, India"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, you’re blocked. We’re here to give power to the patient. For nearly 20 years, we’ve built the leading healthcare marketplace - helping tens of millions of people find and book the...",
+      "applyUrl": "https://job-boards.greenhouse.io/zocdoc/jobs/8435210",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/zocdoc/jobs/8435210",
+      "postedAt": "2026-12-07T06:11:52-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "AWS",
+        "Docker",
+        "Java",
+        "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4758831005",
+      "company": "OPSWAT",
+      "position": "AI Native Senior SDET (Test Automation)",
+      "location": "Veszprém, Veszprém, Hungary",
+      "locations": [
+        "Veszprém, Veszprém, Hungary"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4758831005?gh_jid=4758831005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4758831005?gh_jid=4758831005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Docker",
+        "Cursor",
+        "Copilot",
+        "Angular",
+        "Redis",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4533753005",
+      "company": "OPSWAT",
+      "position": "AI-Native Software Engineer (Back-end, Go)",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go",
+        "Azure",
+        "Docker",
         "Kubernetes",
-        "Rails"
+        "Cursor",
+        "Copilot",
+        "Java",
+        "MongoDB"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4563487005",
+      "company": "OPSWAT",
+      "position": "AI-Native Software Engineer (Network Security)",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4563487005?gh_jid=4563487005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4563487005?gh_jid=4563487005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Python",
+        "Docker",
+        "Kubernetes",
+        "Copilot",
+        "Redis"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4448237005",
+      "company": "OPSWAT",
+      "position": "SDET - Secure File Gateway",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4448237005?gh_jid=4448237005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4448237005?gh_jid=4448237005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4745443005",
+      "company": "OPSWAT",
+      "position": "Senior Agentic Software Engineer - Sales",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Python",
+        "PostgreSQL",
+        "AWS",
+        "Azure",
+        "Cursor",
+        "Copilot",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4231648005",
+      "company": "OPSWAT",
+      "position": "Senior AI-Native Software Engineer",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Rust",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4481087005",
+      "company": "OPSWAT",
+      "position": "Software Engineer (C++)",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4481087005?gh_jid=4481087005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4481087005?gh_jid=4481087005",
+      "postedAt": "2026-12-07T05:16:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker",
+        "Copilot",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-statisfy-2706b69d-b145-479b-b59d-b6dae59e5ae7",
+      "company": "Statisfy",
+      "position": "Founding Sales Engineer",
+      "location": "India",
+      "locations": [
+        "India"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT STATISFY\n\nStatisfy is an AI-powered customer intelligence platform. We help enterprise teams understand, manage and grow their customer relationships using AI agents and automation.\n\n\n\nROLE OVERVIEW\n\nWe are hiring our first Sales Engineer to win enterprise customers for Statisfy’s AI-powered...",
+      "applyUrl": "https://jobs.ashbyhq.com/statisfy/2706b69d-b145-479b-b59d-b6dae59e5ae7",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/statisfy/2706b69d-b145-479b-b59d-b6dae59e5ae7",
+      "postedAt": "2026-12-07T05:03:44.077+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173186003",
+      "company": "Celonis",
+      "position": "Lead Deployment Engineer",
+      "location": "Raleigh, US, North Carolina",
+      "locations": [
+        "Raleigh, US, North Carolina"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003",
+      "postedAt": "2026-12-06T15:23:58-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-7686200003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Public Sector",
+      "location": "Remote, US, Washington DC",
+      "locations": [
+        "Remote, US, Washington DC"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7686200003?gh_jid=7686200003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7686200003?gh_jid=7686200003",
+      "postedAt": "2026-12-06T15:23:53-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173273003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Hi Tech",
+      "location": "Redwood City, US, California",
+      "locations": [
+        "Redwood City, US, California"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173273003?gh_jid=8173273003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173273003?gh_jid=8173273003",
+      "postedAt": "2026-12-06T15:23:46-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173340003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Health and Life Sciences",
+      "location": "New York, US, New York",
+      "locations": [
+        "New York, US, New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
+      "postedAt": "2026-12-06T15:23:37-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8173282003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Financial Services",
+      "location": "New York, US, New York",
+      "locations": [
+        "New York, US, New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
+      "postedAt": "2026-12-06T15:23:34-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-celonis-8209130003",
+      "company": "Celonis",
+      "position": "Senior Deployment Engineer - Supply Chain",
+      "location": "Raleigh, US, North Carolina",
+      "locations": [
+        "Raleigh, US, North Carolina"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
+      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8209130003?gh_jid=8209130003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8209130003?gh_jid=8209130003",
+      "postedAt": "2026-12-06T15:05:54-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-director-strategy-operations-urrly-1138628",
+      "company": "Urrly",
+      "position": "Director, Strategy & Operations",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "$155k–$185k",
+      "description": "The opportunity Help build the hiring infrastructure that growing companies rely on for their most important hires. You’ll start by working alongside the CEO and COO to learn how the business serves clients and makes money. From there, you’ll build the team and operating practices that allow the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "postedAt": "2026-12-05T15:20:04+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Go",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "company": "Assignar",
+      "position": "Forward Deployed Engineer (Brisbane)",
+      "location": "Remote (Oceania)",
+      "locations": [
+        "Oceania"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Forward Deployed Engineer Full time Location: Brisbane, Queensland. Hybrid / remote friendly Level: Senior / Mid-level This isn't a traditional engineering role. We're looking for someone who lives at the intersection of AI, customer obsession, and shipping: someone who believes the future of...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+      "postedAt": "2026-12-05T13:40:04+00:00",
+      "tags": [
+        "Claude Code",
+        "React Native",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Supabase",
+        "Cursor",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "company": "Miratech",
+      "position": "Senior Back-End Java Engineer (CX domain)",
+      "location": "Remote (Canada Only)",
+      "locations": [
+        "Canada Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+      "postedAt": "2026-12-05T12:20:04+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "AWS",
+        "Kubernetes",
+        "Copilot",
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -343,35 +792,6 @@
         "Python",
         "Cursor",
         "Copilot",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4758831005",
-      "company": "OPSWAT",
-      "position": "AI Native Senior SDET (Test Automation)",
-      "location": "Veszprém, Veszprém, Hungary",
-      "locations": [
-        "Veszprém, Veszprém, Hungary"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4758831005?gh_jid=4758831005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4758831005?gh_jid=4758831005",
-      "postedAt": "2026-12-04T16:59:22-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Docker",
-        "Cursor",
-        "Copilot",
-        "Angular",
-        "Redis",
         "MCP"
       ],
       "companyIcon": ""
@@ -874,191 +1294,6 @@
         "Claude Code",
         "Python",
         "Ruby",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4533753005",
-      "company": "OPSWAT",
-      "position": "AI-Native Software Engineer (Back-end, Go)",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4533753005?gh_jid=4533753005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Go",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Cursor",
-        "Copilot",
-        "Java",
-        "MongoDB"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4563487005",
-      "company": "OPSWAT",
-      "position": "AI-Native Software Engineer (Network Security)",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4563487005?gh_jid=4563487005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4563487005?gh_jid=4563487005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "Python",
-        "Docker",
-        "Kubernetes",
-        "Copilot",
-        "Redis"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4448237005",
-      "company": "OPSWAT",
-      "position": "SDET - Secure File Gateway",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4448237005?gh_jid=4448237005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4448237005?gh_jid=4448237005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor",
-        "Copilot",
-        "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4745443005",
-      "company": "OPSWAT",
-      "position": "Senior Agentic Software Engineer - Sales",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Azure",
-        "Cursor",
-        "Copilot",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4731624005",
-      "company": "OPSWAT",
-      "position": "Senior AI Engineer, Marketing",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4731624005?gh_jid=4731624005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4731624005?gh_jid=4731624005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Azure",
-        "Cursor",
-        "Copilot",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4231648005",
-      "company": "OPSWAT",
-      "position": "Senior AI-Native Software Engineer",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "Rust",
-        "PostgreSQL",
-        "Docker",
-        "Kubernetes",
-        "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4481087005",
-      "company": "OPSWAT",
-      "position": "Software Engineer (C++)",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4481087005?gh_jid=4481087005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4481087005?gh_jid=4481087005",
-      "postedAt": "2026-12-04T05:48:44-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker",
-        "Copilot",
         "MCP"
       ],
       "companyIcon": ""
@@ -1836,28 +2071,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-celonis-8173282003",
-      "company": "Celonis",
-      "position": "Senior Deployment Engineer - Financial Services",
-      "location": "New York, US, New York",
-      "locations": [
-        "New York, US, New York"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003",
-      "postedAt": "2026-12-03T07:57:29-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-bitwarden-8005324003",
       "company": "Bitwarden",
       "position": "Staff Software Engineer (Provider/Business Unit Portals)",
@@ -1883,25 +2096,6 @@
         "MySQL"
       ],
       "companyIcon": "https://bitwarden.com/favicon.ico"
-    },
-    {
-      "id": "rok-remote-ai-marketer-sermo-1138497",
-      "company": "Sermo",
-      "position": "AI Marketer",
-      "location": "Remote",
-      "locations": [],
-      "remote": true,
-      "salary": "$130k–$160k",
-      "description": "We are looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact. You'll report to a...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-      "postedAt": "2026-12-03T06:18:51+00:00",
-      "tags": [
-        "Claude Code",
-        "MCP"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "le-bounteous-0649f16a-66a2-47d0-b629-1402eaa0c621",
@@ -1973,19 +2167,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-fivetran-8017186003",
+      "id": "gr-fivetran-7980977003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Orchestration",
-      "location": "USA - Austin (dbt)",
+      "location": "Ontario, Canada",
       "locations": [
-        "USA - Austin (dbt)"
+        "Ontario, Canada"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "postedAt": "2026-12-02T23:45:45-05:00",
       "tags": [
         "Claude Code",
@@ -2921,19 +3115,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-alphasense-8887127002",
+      "id": "gr-alphasense-8860806002",
       "company": "AlphaSense",
       "position": "Product Manager, New Content Initiatives and Analysis",
-      "location": "Remote - United Kingdom",
+      "location": "Remote - United States",
       "locations": [
-        "Remote - United Kingdom"
+        "Remote - United States"
       ],
       "remote": true,
       "salary": "",
       "description": "About AlphaSense: AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over...",
-      "applyUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8887127002",
+      "applyUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8860806002",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8887127002",
+      "sourceUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8860806002",
       "postedAt": "2026-12-02T11:16:11-05:00",
       "tags": [
         "Claude Code"
@@ -2995,19 +3189,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-7902820003",
+      "id": "gr-axon-7981676003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Boston, Massachusetts, United States",
+      "location": "Scottsdale, Arizona, United States",
       "locations": [
-        "Boston, Massachusetts, United States"
+        "Scottsdale, Arizona, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
       "postedAt": "2026-12-02T10:48:20-05:00",
       "tags": [
         "Claude Code",
@@ -3115,19 +3309,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359997",
+      "id": "gr-samsara-8359994",
       "company": "Samsara",
       "position": "Lead Design Engineer",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -3215,19 +3409,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8109358",
+      "id": "gr-samsara-7752678",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -4032,19 +4226,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-8011038003",
+      "id": "gr-affirm-8011040003",
       "company": "Affirm",
       "position": "Staff Product Manager, Consumer Growth Loyalty",
-      "location": "Remote US",
+      "location": "Remote Canada",
       "locations": [
-        "Remote US"
+        "Remote Canada"
       ],
       "remote": true,
-      "salary": "$230,000 - $290,000",
+      "salary": "$181,000 - $241,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -4053,19 +4247,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829429003",
+      "id": "gr-affirm-7829427003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -5602,19 +5796,19 @@
       "companyIcon": "https://gusto.com/favicon.ico"
     },
     {
-      "id": "gr-brex-8965883002",
+      "id": "gr-brex-8966312002",
       "company": "Brex",
       "position": "Staff Design Engineer, Design Infrastructure",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "locations": [
-        "San Francisco, California, United States"
+        "Seattle, Washington, United States"
       ],
       "remote": false,
       "salary": "$240,000 - $300,000",
       "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to...",
-      "applyUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
+      "applyUrl": "https://www.brex.com/careers/8966312002?gh_jid=8966312002",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
+      "sourceUrl": "https://www.brex.com/careers/8966312002?gh_jid=8966312002",
       "postedAt": "2026-12-01T11:18:08-05:00",
       "tags": [
         "Claude Code",
@@ -5829,19 +6023,19 @@
       "companyIcon": "https://gusto.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-7865559003",
+      "id": "gr-fivetran-7865591003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Metadata",
-      "location": "Denver, Colorado, United States, AMER",
+      "location": "Oakland, California, United States",
       "locations": [
-        "Denver, Colorado, United States, AMER"
+        "Oakland, California, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "postedAt": "2026-12-01T03:01:24-05:00",
       "tags": [
         "Claude Code",
@@ -5926,19 +6120,19 @@
       "companyIcon": "https://mixpanel.com/favicon.ico"
     },
     {
-      "id": "gr-mixpanel-8222214",
+      "id": "gr-mixpanel-8248501",
       "company": "Mixpanel",
       "position": "Senior Customer Engineer - LATAM (Spanish Speaking)",
-      "location": "Texas, US (Remote)",
+      "location": "Remote, US (Remote)",
       "locations": [
-        "Texas, US (Remote)"
+        "Remote, US (Remote)"
       ],
       "remote": true,
       "salary": "",
       "description": "About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel helps teams see what’s working, diagnose...",
-      "applyUrl": "https://job-boards.greenhouse.io/mixpanel/jobs/8222214",
+      "applyUrl": "https://job-boards.greenhouse.io/mixpanel/jobs/8248501",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/mixpanel/jobs/8222214",
+      "sourceUrl": "https://job-boards.greenhouse.io/mixpanel/jobs/8248501",
       "postedAt": "2026-11-30T19:23:57-05:00",
       "tags": [
         "Claude Code",
@@ -6392,116 +6586,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003",
-      "postedAt": "2026-11-30T06:47:27-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-7683435003",
-      "company": "Celonis",
-      "position": "Lead Deployment Engineer",
-      "location": "Munich, Germany",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683435003?gh_jid=7683435003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/7683435003?gh_jid=7683435003",
-      "postedAt": "2026-11-30T06:47:27-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8042510003",
-      "company": "Celonis",
-      "position": "Principal Deployment Engineer ",
-      "location": "Tokyo, Japan",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003",
-      "postedAt": "2026-11-30T06:47:27-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8007989003",
-      "company": "Celonis",
-      "position": "Senior Data & AI Consultant",
-      "location": "Amsterdam, Netherlands",
-      "locations": [
-        "Amsterdam, Netherlands"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003",
-      "postedAt": "2026-11-30T06:47:27-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8207711003",
-      "company": "Celonis",
-      "position": " Senior Deployment Engineer",
-      "location": "Madrid, Spain",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003",
-      "postedAt": "2026-11-30T06:47:27-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-celonis-8173340003",
-      "company": "Celonis",
-      "position": "Senior Deployment Engineer - Health and Life Sciences",
-      "location": "New York, US, New York",
-      "locations": [
-        "New York, US, New York"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into...",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003",
       "postedAt": "2026-11-30T06:47:27-05:00",
       "tags": [
         "Claude Code",
@@ -7268,34 +7352,6 @@
         "Cursor"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-mattermost-5379251008",
-      "company": "Mattermost",
-      "position": "Senior Full Stack Engineer",
-      "location": "United States",
-      "locations": [
-        "United States"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Trusted by the U.S. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation,...",
-      "applyUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5379251008",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5379251008",
-      "postedAt": "2026-11-25T13:32:18-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "Go",
-        "PostgreSQL",
-        "Cursor",
-        "Copilot",
-        "Redis",
-        "MCP"
-      ],
-      "companyIcon": "https://mattermost.com/favicon.ico"
     },
     {
       "id": "gr-mattermost-5405811008",
@@ -8470,122 +8526,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-fivetran-8179022003",
-      "company": "Fivetran",
-      "position": "Staff Software Engineer",
-      "location": "Novi Sad, South Bačka, Serbia, EMEA",
-      "locations": [
-        "Novi Sad, South Bačka, Serbia, EMEA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8179022003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8179022003",
-      "postedAt": "2026-11-20T07:22:00-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker"
-      ],
-      "companyIcon": "https://fivetran.com/favicon.ico"
-    },
-    {
-      "id": "gr-fivetran-8195548003",
-      "company": "Fivetran",
-      "position": "Lead Full Stack Engineer",
-      "location": "Novi Sad, South Bačka, Serbia, EMEA",
-      "locations": [
-        "Novi Sad, South Bačka, Serbia, EMEA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8195548003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8195548003",
-      "postedAt": "2026-11-20T07:21:38-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker"
-      ],
-      "companyIcon": "https://fivetran.com/favicon.ico"
-    },
-    {
-      "id": "gr-fivetran-8196257003",
-      "company": "Fivetran",
-      "position": "Senior Software Engineer",
-      "location": "Novi Sad, South Bačka, Serbia, EMEA",
-      "locations": [
-        "Novi Sad, South Bačka, Serbia, EMEA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8196257003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8196257003",
-      "postedAt": "2026-11-20T07:18:17-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker"
-      ],
-      "companyIcon": "https://fivetran.com/favicon.ico"
-    },
-    {
-      "id": "gr-fivetran-8196546003",
-      "company": "Fivetran",
-      "position": "Senior Full Stack Engineer",
-      "location": "Novi Sad, South Bačka, Serbia, EMEA",
-      "locations": [
-        "Novi Sad, South Bačka, Serbia, EMEA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8196546003",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8196546003",
-      "postedAt": "2026-11-20T07:18:00-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Docker"
-      ],
-      "companyIcon": "https://fivetran.com/favicon.ico"
-    },
-    {
       "id": "as-Superhuman%20Platform%20Inc-08d1b5f5-69e9-443a-a8df-56a9012739fb",
       "company": "Superhuman Platform Inc",
       "position": "Data Scientist, Growth",
@@ -8912,6 +8852,113 @@
       "tags": [
         "Claude Code",
         "Python"
+      ],
+      "companyIcon": "https://fivetran.com/favicon.ico"
+    },
+    {
+      "id": "gr-fivetran-8007249003",
+      "company": "Fivetran",
+      "position": "Senior Software Engineer",
+      "location": "Oakland, California, United States, AMER",
+      "locations": [
+        "Oakland, California, United States, AMER"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8007249003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8007249003",
+      "postedAt": "2026-11-19T10:13:32-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Copilot"
+      ],
+      "companyIcon": "https://fivetran.com/favicon.ico"
+    },
+    {
+      "id": "gr-fivetran-7812269003",
+      "company": "Fivetran",
+      "position": "Principal Software Engineer, AI Tooling & Adoption",
+      "location": "Oakland, California, United States, AMER",
+      "locations": [
+        "Oakland, California, United States, AMER"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7812269003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7812269003",
+      "postedAt": "2026-11-19T10:13:31-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Python",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Docker",
+        "Kubernetes",
+        "Copilot",
+        "Java"
+      ],
+      "companyIcon": "https://fivetran.com/favicon.ico"
+    },
+    {
+      "id": "gr-fivetran-7772283003",
+      "company": "Fivetran",
+      "position": "Staff Software Engineer",
+      "location": "Toronto, Ontario, Canada",
+      "locations": [
+        "Toronto, Ontario, Canada"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7772283003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7772283003",
+      "postedAt": "2026-11-19T10:11:36-05:00",
+      "tags": [
+        "Claude Code",
+        "Firebase",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Java",
+        "MongoDB"
+      ],
+      "companyIcon": "https://fivetran.com/favicon.ico"
+    },
+    {
+      "id": "gr-fivetran-8008070003",
+      "company": "Fivetran",
+      "position": "Senior Program Manager",
+      "location": "Bengaluru, Karnataka, India, APAC",
+      "locations": [
+        "Bengaluru, Karnataka, India, APAC"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8008070003",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8008070003",
+      "postedAt": "2026-11-19T10:09:35-05:00",
+      "tags": [
+        "Claude Code",
+        "AWS",
+        "GCP",
+        "Azure"
       ],
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
@@ -9559,41 +9606,6 @@
         "TypeScript",
         "Python",
         "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-ruby-labs-fbd0a088-0104-4802-a693-2690be572181",
-      "company": "Ruby Labs",
-      "position": "AI Engineer",
-      "location": "Ukraine · Moldova · Albania · Kazakhstan · Montenegro · European Union · Serbia · Georgia",
-      "locations": [
-        "Ukraine",
-        "Moldova",
-        "Albania",
-        "Kazakhstan",
-        "Montenegro",
-        "European Union",
-        "Serbia",
-        "Georgia"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "ABOUT US\n\nRuby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking...",
-      "applyUrl": "https://jobs.ashbyhq.com/ruby-labs/fbd0a088-0104-4802-a693-2690be572181",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/ruby-labs/fbd0a088-0104-4802-a693-2690be572181",
-      "postedAt": "2026-11-13T09:23:15.613+00:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "PostgreSQL",
-        "Cursor",
-        "Ruby",
-        "Redis",
         "MCP"
       ],
       "companyIcon": ""
