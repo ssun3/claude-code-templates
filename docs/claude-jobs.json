@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T09:09:43.830528+00:00",
-  "totalJobs": 668,
+  "lastUpdated": "2026-12-21T10:17:51.351785+00:00",
+  "totalJobs": 666,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,128 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "le-provectus-5b1da0f4-0ebf-47c0-a895-dc9637a7245c",
+      "company": "Provectus",
+      "position": "Senior AI/ML Engineer (GenAI, AWS)",
+      "location": "Serbia · North Macedonia",
+      "locations": [
+        "Serbia",
+        "North Macedonia"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "About Provectus\nProvectus is an AWS Premier Partner and an Anthropic Strategic Partner, working at the frontier of applied AI. We help enterprises turn Claude, agentic systems, and their own data into measurable business outcomes — through bespoke applications, managed services, and advisory...",
+      "applyUrl": "https://jobs.lever.co/provectus/5b1da0f4-0ebf-47c0-a895-dc9637a7245c",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/provectus/5b1da0f4-0ebf-47c0-a895-dc9637a7245c",
+      "postedAt": "2026-12-21T09:39:25.178000+00:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Rust",
+        "Go",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Kubernetes",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-assemblyai-4765044005",
+      "company": "AssemblyAI",
+      "position": "Senior Research Engineer, Performance",
+      "location": "New York City",
+      "locations": [
+        "New York City"
+      ],
+      "remote": false,
+      "salary": "$270,000 - $310,000",
+      "description": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of...",
+      "applyUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4765044005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4765044005",
+      "postedAt": "2026-12-21T04:40:00-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-boulevard-4727429006",
+      "company": "Boulevard",
+      "position": "Staff Product Analyst",
+      "location": "Remote - USA",
+      "locations": [
+        "Remote - USA"
+      ],
+      "remote": true,
+      "salary": "$138,600 - $173,200",
+      "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon...",
+      "applyUrl": "https://job-boards.greenhouse.io/boulevard/jobs/4727429006",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/boulevard/jobs/4727429006",
+      "postedAt": "2026-12-21T00:00:12-05:00",
+      "tags": [
+        "Claude Code",
+        "Python"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4758966005",
+      "company": "OPSWAT",
+      "position": "AI Native Senior Software Engineer - MD Drive",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4758966005?gh_jid=4758966005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4758966005?gh_jid=4758966005",
+      "postedAt": "2026-12-20T23:38:41-05:00",
+      "tags": [
+        "Claude Code",
+        "Cursor",
+        "Copilot",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-opswat-4231648005",
+      "company": "OPSWAT",
+      "position": "Senior AI-Native Software Engineer",
+      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+      "locations": [
+        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
+      "applyUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
+      "source": "Greenhouse",
+      "sourceUrl": "https://www.opswat.com/jobs/4231648005?gh_jid=4231648005",
+      "postedAt": "2026-12-20T23:18:29-05:00",
+      "tags": [
+        "Claude Code",
+        "Rust",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-sonyinteractiveentertainmentglobal-6208604004",
       "company": "PlayStation Global",
@@ -202,37 +324,6 @@
         "MCP"
       ],
       "companyIcon": "https://harvey.ai/favicon.ico"
-    },
-    {
-      "id": "le-provectus-b282734a-ec17-4fe2-a919-4abb9dcb621e",
-      "company": "Provectus",
-      "position": "Senior AI/ML Engineer (GenAI, AWS)",
-      "location": "Medellín, Antioquia · Bogotá, Capital District · Cali, Valle del Cauca · Bucaramanga, Santander",
-      "locations": [
-        "Medellín, Antioquia",
-        "Bogotá, Capital District",
-        "Cali, Valle del Cauca",
-        "Bucaramanga, Santander"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Provectus is an Anthropic Preferred Partner in Anthropic's Claude Partner Network and an AWS Premier Partner. We use AI to automate business processes for clients in finance, healthcare, life sciences, and other industries. Projects run 1–4 months with lean teams, entirely in the cloud and mostly...",
-      "applyUrl": "https://jobs.lever.co/provectus/b282734a-ec17-4fe2-a919-4abb9dcb621e",
-      "source": "Lever",
-      "sourceUrl": "https://jobs.lever.co/provectus/b282734a-ec17-4fe2-a919-4abb9dcb621e",
-      "postedAt": "2026-12-18T20:07:50.164000+00:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
-        "AWS",
-        "GCP",
-        "Azure",
-        "MCP"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "le-provectus-1c51dc1f-682c-4f8f-929e-a5d90b30f32b",
@@ -676,19 +767,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-7865591003",
+      "id": "gr-fivetran-7865559003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Metadata",
-      "location": "Oakland, California, United States",
+      "location": "Denver, Colorado, United States, AMER",
       "locations": [
-        "Oakland, California, United States"
+        "Denver, Colorado, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "postedAt": "2026-12-18T12:22:08-05:00",
       "tags": [
         "Claude Code",
@@ -1156,26 +1247,6 @@
       "companyIcon": "https://notion.so/favicon.ico"
     },
     {
-      "id": "gr-humaninterest-8357115",
-      "company": "Human Interest",
-      "position": "Product Manager - AI Augmented",
-      "location": "United States, Remote",
-      "locations": [
-        "United States, Remote"
-      ],
-      "remote": true,
-      "salary": "$135,000 - $180,000",
-      "description": "Human Interest is on a mission to ensure that people in all lines of work have access to retirement benefits. More than half of all working Americans are not saving enough for their future. Too often, it’s because they are employed by a company that doesn’t offer a retirement plan. Human Interest...",
-      "applyUrl": "https://job-boards.greenhouse.io/humaninterest/jobs/8357115",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/humaninterest/jobs/8357115",
-      "postedAt": "2026-12-17T17:11:47-05:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-humaninterest-7927646",
       "company": "Human Interest",
       "position": "Senior Software Engineer",
@@ -1275,27 +1346,6 @@
         "Ruby"
       ],
       "companyIcon": "https://gusto.com/favicon.ico"
-    },
-    {
-      "id": "gr-boulevard-4727429006",
-      "company": "Boulevard",
-      "position": "Staff Product Analyst",
-      "location": "Remote - USA",
-      "locations": [
-        "Remote - USA"
-      ],
-      "remote": true,
-      "salary": "$138,600 - $173,200",
-      "description": "Who is Boulevard? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months interviewing salon...",
-      "applyUrl": "https://job-boards.greenhouse.io/boulevard/jobs/4727429006",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/boulevard/jobs/4727429006",
-      "postedAt": "2026-12-17T16:45:16-05:00",
-      "tags": [
-        "Claude Code",
-        "Python"
-      ],
-      "companyIcon": ""
     },
     {
       "id": "anth-5455618008",
@@ -1515,19 +1565,19 @@
       "companyIcon": "https://datadoghq.com/favicon.ico"
     },
     {
-      "id": "gr-axon-7981676003",
+      "id": "gr-axon-7902820003",
       "company": "Axon",
       "position": "Senior FPGA & Firmware Engineer - SDR",
-      "location": "Scottsdale, Arizona, United States",
+      "location": "Boston, Massachusetts, United States",
       "locations": [
-        "Scottsdale, Arizona, United States"
+        "Boston, Massachusetts, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7981676003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/7902820003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -2261,19 +2311,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-7752678",
+      "id": "gr-samsara-8109358",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - US",
+      "location": "Remote - Canada",
       "locations": [
-        "Remote - US"
+        "Remote - Canada"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
       "postedAt": "2026-12-16T12:21:40-05:00",
       "tags": [
         "Claude Code",
@@ -4903,35 +4953,6 @@
         "Cursor",
         "Copilot",
         "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-opswat-4745443005",
-      "company": "OPSWAT",
-      "position": "Senior Agentic Software Engineer - Sales",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4745443005?gh_jid=4745443005",
-      "postedAt": "2026-12-11T02:20:50-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "Python",
-        "PostgreSQL",
-        "AWS",
-        "Azure",
-        "Cursor",
-        "Copilot",
-        "MCP"
       ],
       "companyIcon": ""
     },
@@ -7687,29 +7708,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-opswat-4758966005",
-      "company": "OPSWAT",
-      "position": "AI Native Senior Software Engineer - MD Drive",
-      "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "OPSWAT , a global leader in IT, OT , and ICS critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over...",
-      "applyUrl": "https://www.opswat.com/jobs/4758966005?gh_jid=4758966005",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.opswat.com/jobs/4758966005?gh_jid=4758966005",
-      "postedAt": "2026-12-08T05:31:00-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-thanx-8161928003",
       "company": "Thanx",
       "position": "Senior Product Manager, AI-native platform",
@@ -7913,29 +7911,6 @@
         "Docker",
         "Java",
         "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-zocdoc-8331079",
-      "company": "Zocdoc",
-      "position": "Senior Integration Health Engineer",
-      "location": "Pune, Maharashtra, India",
-      "locations": [
-        "Pune, Maharashtra, India"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, you’re blocked. We’re here to give power to the patient. For nearly 20 years, we’ve built the leading healthcare marketplace - helping tens of millions of people find and book the...",
-      "applyUrl": "https://job-boards.greenhouse.io/zocdoc/jobs/8331079",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zocdoc/jobs/8331079",
-      "postedAt": "2026-12-07T12:08:46-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "AWS",
-        "Azure"
       ],
       "companyIcon": ""
     },
@@ -8893,19 +8868,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-brex-8966308002",
+      "id": "gr-brex-8965883002",
       "company": "Brex",
       "position": "Staff Design Engineer, Design Infrastructure",
-      "location": "New York, New York, United States",
+      "location": "San Francisco, California, United States",
       "locations": [
-        "New York, New York, United States"
+        "San Francisco, California, United States"
       ],
       "remote": false,
       "salary": "$240,000 - $300,000",
       "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to...",
-      "applyUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "applyUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "sourceUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
       "postedAt": "2026-12-01T11:18:08-05:00",
       "tags": [
         "Claude Code",
@@ -10425,26 +10400,6 @@
         "AWS",
         "Kotlin",
         "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-viralnation-5281628007",
-      "company": "Viral Nation Inc.",
-      "position": "Director, Content Marketing",
-      "location": "Canada",
-      "locations": [
-        "Canada"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "At Viral Nation, we specialize in building social-first ecosystems for brands to connect with the modern consumer journey. Our integrated solutions align strategy, talent, media, and technology with culturally relevant creativity to scale the world’s fastest-growing digital brands. Viral Nation...",
-      "applyUrl": "https://job-boards.greenhouse.io/viralnation/jobs/5281628007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/viralnation/jobs/5281628007",
-      "postedAt": "2026-11-18T14:20:10-05:00",
-      "tags": [
-        "Claude Code"
       ],
       "companyIcon": ""
     },
@@ -14411,33 +14366,6 @@
       "companyIcon": "https://e2b.dev/favicon.ico"
     },
     {
-      "id": "le-xsolla-d370a7d6-0923-441a-8af3-f5526d3d061c",
-      "company": "Xsolla",
-      "position": "Junior Developer (AI Engineering)",
-      "location": "Vladivostok",
-      "locations": [
-        "Vladivostok"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "ABOUT US\nXsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the...",
-      "applyUrl": "https://jobs.lever.co/xsolla/d370a7d6-0923-441a-8af3-f5526d3d061c",
-      "source": "Lever",
-      "sourceUrl": "https://jobs.lever.co/xsolla/d370a7d6-0923-441a-8af3-f5526d3d061c",
-      "postedAt": "2026-10-13T13:49:26.622000+00:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "PostgreSQL",
-        "Supabase",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-etude-bcb6c67a-cc8e-4f4b-9b33-0b813e6c72d4",
       "company": "Etude",
       "position": "Senior Full Stack Software Engineer (Austin)",
@@ -16193,6 +16121,36 @@
         "Go",
         "Cursor",
         "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "le-xsolla-a14913d3-128a-4239-b6fd-caec7332790d",
+      "company": "Xsolla",
+      "position": "Principal Engineer — DevX & AI",
+      "location": "Montreal · Canada · Serbia",
+      "locations": [
+        "Montreal",
+        "Canada",
+        "Serbia"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "ABOUT YOU\nWe are looking for a Principal Engineer to take architectural ownership of the agent-readable Shop Builder platform. This is the most senior individual contributor role on the DevX and AI team, and the decisions you make here — which surfaces to expose, which formats to support, which...",
+      "applyUrl": "https://jobs.lever.co/xsolla/a14913d3-128a-4239-b6fd-caec7332790d",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/xsolla/a14913d3-128a-4239-b6fd-caec7332790d",
+      "postedAt": "2026-05-14T20:54:36.378000+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "AWS",
+        "GCP",
+        "Cursor",
+        "Vue.js",
+        "MCP"
       ],
       "companyIcon": ""
     },
