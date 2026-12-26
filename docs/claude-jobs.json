@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T10:03:55.803575+00:00",
-  "totalJobs": 650,
+  "lastUpdated": "2026-12-26T09:36:23.202241+00:00",
+  "totalJobs": 649,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,28 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "company": "GitLab",
+      "position": "Senior Revenue Analytics Analyst",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "postedAt": "2026-12-25T01:00:21+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-coast-6212510004",
       "company": "Coast",
@@ -220,28 +242,6 @@
         "Cursor"
       ],
       "companyIcon": "https://intercom.com/favicon.ico"
-    },
-    {
-      "id": "gr-gitlab-8999384002",
-      "company": "GitLab",
-      "position": "Senior Revenue Analytics Analyst ",
-      "location": "Remote, United States",
-      "locations": [
-        "Remote, United States"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "postedAt": "2026-12-24T09:48:59-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "MCP"
-      ],
-      "companyIcon": "https://gitlab.com/favicon.ico"
     },
     {
       "id": "as-hud-ed3cca5d-1662-4312-9756-8cb61d63d4cf",
@@ -2234,27 +2234,6 @@
       "companyIcon": ""
     },
     {
-      "id": "rok-remote-gtm-data-lead-clickhouse-1139375",
-      "company": "ClickHouse",
-      "position": "GTM Data Lead",
-      "location": "Remote (US Only)",
-      "locations": [
-        "US Only"
-      ],
-      "remote": true,
-      "salary": "$150k–$220k",
-      "description": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "postedAt": "2026-12-21T20:20:07+00:00",
-      "tags": [
-        "Claude Code",
-        "Python"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-twilio-8400397",
       "company": "Twilio",
       "position": "Senior Platform Engineer - Agentic Engineering",
@@ -4086,19 +4065,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8109358",
+      "id": "gr-samsara-7752678",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "postedAt": "2026-12-16T12:21:40-05:00",
       "tags": [
         "Claude Code",
